@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIGAR KING 雪茄王 台北雪茄館 | 台北大安區頂級雪茄吧</title>
+    <!-- 引入 Tailwind CSS 用於快速版面美化 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Font (Playfair Display & Noto Sans TC) -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Noto Sans TC', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        gold: {
+                            50: '#fdfbf7',
+                            100: '#fbf7ed',
+                            500: '#c5a880',
+                            600: '#b39268',
+                            700: '#94744d',
+                        },
+                        cigar: {
+                            900: '#14110f',
+                            950: '#0d0b0a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #0d0b0a;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(13, 11, 10, 0.8), rgba(13, 11, 10, 0.95)), 
+                        url('https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&q=80&w=1600') no-repeat center center/cover;
+        }
+    </style>
+</head>
+<body class="text-stone-200 antialiased">
+
+    <!-- 導覽列 -->
+    <nav class="sticky top-0 z-50 bg-cigar-950/90 backdrop-blur-md border-b border-stone-800 py-4 px-6">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="font-serif text-xl tracking-wider font-bold text-gold-500">CIGAR KING</span>
+                <span class="text-xs tracking-widest text-stone-400">雪茄王 台北雪茄館</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                <a href="#about" class="hover:text-gold-500 transition">特色介紹</a>
+                <a href="#promotion" class="hover:text-gold-500 transition">最新優惠</a>
+                <a href="#reviews" class="hover:text-gold-500 transition">賓客評價</a>
+                <a href="#info" class="hover:text-gold-500 transition">營業資訊</a>
+            </div>
+            <div>
+                <a href="tel:0900080486" class="bg-gold-600 hover:bg-gold-700 text-stone-950 text-sm font-bold px-4 py-2 rounded transition">
+                    立即預約
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主視覺 (Hero Section) -->
+    <header class="hero-bg min-h-[85vh] flex flex-col justify-center items-center text-center px-4 relative">
+        <!-- 重新開幕 Banner -->
+        <div class="mb-6 inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-400 px-4 py-1.5 rounded-full text-sm font-medium animate-pulse">
+            <span>✨</span> 慶祝重新開幕！7月特別優惠進行中
+        </div>
+
+        <h1 class="font-serif text-4xl md:text-6xl font-bold tracking-wider text-stone-100 mb-2">CIGAR KING</h1>
+        <p class="text-xl md:text-2xl font-light text-gold-500 tracking-widest mb-6">雪茄王 台北雪茄館</p>
+        
+        <div class="flex items-center justify-center gap-2 mb-8 bg-stone-900/60 px-4 py-2 rounded-lg border border-stone-800">
+            <span class="text-yellow-500 text-lg">★</span>
+            <span class="font-bold text-stone-100">4.9</span>
+            <span class="text-stone-400 text-sm">(64 則 Google 評論)</span>
+            <span class="text-stone-600">|</span>
+            <span class="text-stone-300 text-sm">台北大安區頂級菸草酒吧</span>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+            <a href="https://linktr.ee" target="_blank" class="bg-gold-500 hover:bg-gold-600 text-stone-950 font-bold px-8 py-3.5 rounded-lg transition text-center shadow-lg shadow-gold-500/10">
+                線上社群 (Linktree)
+            </a>
+            <a href="#info" class="bg-stone-900/80 hover:bg-stone-800 border border-stone-700 text-stone-200 font-bold px-8 py-3.5 rounded-lg transition text-center">
+                查看位置與營業時間
+            </a>
+        </div>
+    </header>
+
+    <!-- 限時優惠 (Promotion) -->
+    <section id="promotion" class="py-16 bg-gradient-to-r from-amber-950/40 to-stone-950 border-y border-amber-900/30">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h3 class="text-gold-500 tracking-widest text-sm font-bold uppercase mb-2">Grand Reopening</h3>
+            <h2 class="text-2xl md:text-3xl font-bold text-stone-100 mb-6">歡慶重新開幕・限定優惠</h2>
+            <div class="bg-stone-900/80 border-2 border-gold-600/30 rounded-2xl p-8 max-w-xl mx-auto shadow-2xl">
+                <p class="text-gold-500 text-lg font-medium mb-2">7月份專屬禮遇</p>
+                <p class="text-3xl md:text-4xl font-extrabold text-stone-100 my-4 tracking-wider">酒水買一送一！</p>
+                <p class="text-stone-400 text-sm leading-relaxed">
+                    不論是搭配雪茄的精選威士忌、經典調酒或無酒精飲品，活動期間均享買一送一。快邀請同好一同前來共度微醺時光。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 特色介紹 (About/Features) -->
+    <section id="about" class="py-20 max-w-6xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="font-serif text-3xl font-bold tracking-wider text-stone-100">極致感官體驗</h2>
+            <p class="text-stone-400 mt-2">為台北雪茄愛好者打造的專屬私密空間</p>
+            <div class="w-12 h-0.5 bg-gold-500 mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- 特色 1 -->
+            <div class="bg-stone-900/50 border border-stone-800/80 p-8 rounded-xl hover:border-gold-500/40 transition">
+                <div class="text-gold-500 text-3xl mb-4">💨</div>
+                <h3 class="text-xl font-bold text-stone-100 mb-3">頂級強效抽氣系統</h3>
+                <p class="text-stone-400 text-sm leading-relaxed">
+                    店內配備專業級的高效抽氣與空氣過濾系統。即使多位好友同堂，空氣依舊保持舒適乾淨，衣物不殘留沉重菸味。
+                </p>
+            </div>
+            <!-- 特色 2 -->
+            <div class="bg-stone-900/50 border border-stone-800/80 p-8 rounded-xl hover:border-gold-500/40 transition">
+                <div class="text-gold-500 text-3xl mb-4">🍂</div>
+                <h3 class="text-xl font-bold text-stone-100 mb-3">嚴選頂級雪茄品項</h3>
+                <p class="text-stone-400 text-sm leading-relaxed">
+                    每支雪茄皆由老闆親自挑選、妥善保存，維持在最佳溫濕度。從入門新手到資深老饕，皆能獲得店長最專業、精準的風味推薦。
+                </p>
+            </div>
+            <!-- 特色 3 -->
+            <div class="bg-stone-900/50 border border-stone-800/80 p-8 rounded-xl hover:border-gold-500/40 transition">
+                <div class="text-gold-500 text-3xl mb-4">☕</div>
+                <h3 class="text-xl font-bold text-stone-100 mb-3">精緻飲品完美搭配</h3>
+                <p class="text-stone-400 text-sm leading-relaxed">
+                    除了豐富酒水外，更提供備受推崇的氣泡水（$300無限暢飲）及極具人氣的現調「可可咖啡」，將雪茄風味提升至全新層次。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 賓客評價 (Reviews) -->
+    <section id="reviews" class="py-20 bg-stone-950">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl font-bold tracking-wider text-stone-100">忠實顧客好評</h2>
+                <p class="text-stone-400 mt-2">來自 Google Maps 的真實回饋（評分 4.9 ★★★★★）</p>
+                <div class="w-12 h-0.5 bg-gold-500 mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- 評價 1 -->
+                <div class="bg-stone-900 p-6 rounded-xl border border-stone-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-yellow-500 mb-3">★★★★★</div>
+                        <p class="text-stone-300 text-sm leading-relaxed mb-6">
+                            "服務品質極好，抽氣很讚，尤其店長以及店員的專業知識推薦給客人的適合的雪茄！"
+                        </p>
+                    </div>
+                    <div>
+                        <div class="h-px bg-stone-800 my-3"></div>
+                        <p class="text-xs text-stone-400 font-bold">Google 顧客評論精選</p>
+                    </div>
+                </div>
+
+                <!-- 評價 2 -->
+                <div class="bg-stone-900 p-6 rounded-xl border border-stone-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-yellow-500 mb-3">★★★★★</div>
+                        <p class="text-stone-300 text-sm leading-relaxed mb-6">
+                            "整體環境，氛圍，服務人員都很棒，雪茄的品質沒話說，台北大安區雪茄唯一選擇！"
+                        </p>
+                    </div>
+                    <div>
+                        <div class="h-px bg-stone-800 my-3"></div>
+                        <p class="text-xs text-stone-400 font-bold">Google 顧客評論精選</p>
+                    </div>
+                </div>
+
+                <!-- 評價 3 -->
+                <div class="bg-stone-900 p-6 rounded-xl border border-stone-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-yellow-500 mb-3">★★★★★</div>
+                        <p class="text-stone-300 text-sm leading-relaxed mb-6">
+                            "室內、室外都很溫馨舒適的一家雪茄館，每支雪茄都是老闆自己精挑細選過的好品項。氣泡水300元無限喝到爽，讚啦！"
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <div class="h-px bg-stone-800 my-3"></div>
+                            <p class="text-xs text-stone-400 font-bold">Michael (在地嚮導)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 營業資訊與聯絡方式 (Info Section) -->
+    <section id="info" class="py-20 max-w-6xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+            <!-- 資訊清單 -->
+            <div>
+                <h2 class="font-serif text-3xl font-bold tracking-wider text-stone-100 mb-8">店鋪資訊</h2>
+                
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <span class="text-gold-500 text-xl mt-0.5">📍</span>
+                        <div>
+                            <h4 class="font-bold text-stone-200">地址</h4>
+                            <p class="text-stone-400 text-sm mt-1">106臺北市大安區建安里忠孝東路四段181巷41號</p>
+                            <p class="text-stone-500 text-xs mt-0.5">(2HV2+P8 建安里 臺北市大安區)</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <span class="text-gold-500 text-xl mt-0.5">📞</span>
+                        <div>
+                            <h4 class="font-bold text-stone-200">電話聯絡</h4>
+                            <p class="text-stone-400 text-sm mt-1">
+                                <a href="tel:0900080486" class="hover:underline hover:text-gold-500">0900 080 486</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <span class="text-gold-500 text-xl mt-0.5">⏰</span>
+                        <div>
+                            <h4 class="font-bold text-stone-200">營業時間</h4>
+                            <p class="text-stone-400 text-sm mt-1">每日下午 15:00 開始營業</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <span class="text-gold-500 text-xl mt-0.5">🍷</span>
+                        <div>
+                            <h4 class="font-bold text-stone-200">服務項目</h4>
+                            <p class="text-stone-400 text-sm mt-1">內用 ‧ 外送 ‧ 雪茄專業解說 ‧ 精選酒水/軟飲</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10 flex flex-wrap gap-4">
+                    <a href="https://maps.google.com/?q=106臺北市大安區忠孝東路四段181巷41號" target="_blank" class="bg-stone-900 hover:bg-stone-800 text-stone-200 text-sm font-medium px-5 py-3 rounded-lg border border-stone-800 transition flex items-center gap-2">
+                        <span>🗺️</span> 規劃 Google 地圖路線
+                    </a>
+                </div>
+            </div>
+
+            <!-- 地圖區塊 / 預留外觀 -->
+            <div class="h-80 md:h-[400px] w-full rounded-2xl overflow-hidden border border-stone-800 shadow-xl bg-stone-900/40 relative">
+                <!-- 這裡可以嵌入真實的 Google 地圖 Iframe，下方為高質感暫代背景 -->
+                <div class="absolute inset-0 flex flex-col justify-center items-center p-6 text-center">
+                    <span class="text-4xl mb-4">📍</span>
+                    <h3 class="text-lg font-bold text-stone-100 mb-1">CIGAR KING 雪茄王</h3>
+                    <p class="text-stone-400 text-sm mb-6 max-w-xs">座落於大安區東區巷弄，鄰近捷運忠孝敦化站，出站步行即可抵達。</p>
+                    <a href="https://maps.google.com/?q=106臺北市大安區忠孝東路四段181巷41號" target="_blank" class="bg-gold-500 hover:bg-gold-600 text-stone-950 text-xs font-bold px-6 py-2.5 rounded-full transition uppercase tracking-wider">
+                        導航至雪茄館
+                    </a>
+                </div>
+                <div class="absolute inset-0 bg-stone-950/20 pointer-events-none"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="bg-cigar-950 border-t border-stone-900 py-12 px-6 text-center text-xs text-stone-500">
+        <div class="max-w-6xl mx-auto space-y-4">
+            <p class="font-serif tracking-widest text-gold-500 text-sm font-bold">CIGAR KING TAIPEI</p>
+            <p>© 2026 CIGAR KING 雪茄王 台北雪茄館. All rights reserved.</p>
+            <div class="flex justify-center gap-4 text-stone-400">
+                <a href="https://linktr.ee" target="_blank" class="hover:text-gold-500 transition">Linktree</a>
+                <span>•</span>
+                <a href="tel:0900080486" class="hover:text-gold-500 transition">預約電話</a>
+            </div>
+            <p class="text-[10px] text-stone-600 max-w-md mx-auto pt-4 border-t border-stone-900/60">
+                ⚠️ 警語：吸菸有害健康，未滿20歲禁止吸菸。禁止酒駕，酒後不開車，安全有保障。
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
